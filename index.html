@@ -8,7 +8,8 @@
 <meta property="og:title" content="Vuelo EV33 · Cumpleaños de Evonny ✈️">
 <meta property="og:description" content="Tienes un asiento especial. Haz tu check-in e imprime tu pase de abordar.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="og.png">
+<meta property="og:image" content="https://reportesevo-sys.github.io/cumple33evo/og.png">
+<meta property="og:url" content="https://reportesevo-sys.github.io/cumple33evo/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Montserrat:wght@400;500;600;700&display=swap">
 <style>
@@ -152,12 +153,12 @@ footer{color:var(--dim);font-size:13px;text-align:center;padding-bottom:40px}
 <section class="wrap pass" id="acts">
   <div class="must">
     <h2>Check-in obligatorio</h2>
-    <p>Sin confirmación no hay abordaje: necesito saber quién llega para reservar tu lugar.</p>
-    <a class="btn" id="wa" href="https://wa.me/51989904087?text=Confirmo%20mi%20asistencia">Confirmar mi asistencia</a>
+    <p>Sin confirmación no hay abordaje: tu lugar se reserva al entrar a la sala de embarque (el grupo de pasajeros confirmados). <strong style="color:var(--gold)">Entra solo si vas a asistir.</strong></p>
+    <a class="btn" id="wa" href="https://chat.whatsapp.com/IlhQjheBhh97Gqv2HN7PBA">Confirmo mi asistencia · Únete al grupo</a>
   </div>
   <div class="duty">
     <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8 H19 L18 21 H6 Z M9 8 V6 A3 3 0 0 1 15 6 V8" fill="none" stroke="#F2C14E" stroke-width="1.6" stroke-linejoin="round"/></svg>
-    <div><b>DUTY FREE</b><p>¿Quieres llevar algo a bordo? Aquí mi wish list.</p></div>
+    <div><b>DUTY FREE</b><p>Si quieres darme un regalito, aquí está mi wish list. Pero lo más importante es tu presencia.</p></div>
     <a class="btn ghost" href="https://mywishlist.online/w/re5k89/evonnys-wishlist">Ver wish list</a>
   </div>
   <div class="acts">
@@ -206,8 +207,6 @@ tick();setInterval(tick,1000);
 const show=name=>{
   const n=(name||'').trim();
   document.getElementById('pname').textContent=n||'Invitado/a VIP';
-  const msg=n?`Confirmo mi asistencia - ${n}`:'Confirmo mi asistencia';
-  document.getElementById('wa').href='https://wa.me/51989904087?text='+encodeURIComponent(msg);
   ['pass','acts','foot'].forEach(id=>document.getElementById(id).classList.add('on'));
   document.getElementById('notice').style.display='none';
   document.getElementById('pass').scrollIntoView({behavior:still?'auto':'smooth',block:'start'});
