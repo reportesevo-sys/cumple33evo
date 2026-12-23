@@ -59,8 +59,8 @@ h1{margin:8px 0 0;font-size:clamp(32px,8vw,44px);line-height:1.08}
   <p class="call">Última llamada</p>
   <h1>Pasajer@ del vuelo EV33: sus 33 años están por despegar...</h1>
   <p style="margin:10px 0 0;font-size:20px;line-height:1.35;color:var(--gold);font-weight:700">y TÚ tienes un asiento especial, porque este vuelo no sería el mismo sin ti. Gracias desde ya por subirte conmigo.</p>
-  <div class="tiles mono" id="tiles" aria-label="Amador"></div>
-  <p class="place">Amador Rooftop · Av. Camino Real 315, 5.º piso, San Isidro</p>
+  <div class="tiles mono" id="tiles" aria-label="Mandala"></div>
+  <p class="place">Mandala Miraflores · Calle Cantuarias 151, Miraflores</p>
 </header>
 
 <style>
@@ -113,14 +113,14 @@ button,.btn{font:700 13px Montserrat,sans-serif;letter-spacing:2px;padding:15px 
       <div class="route mono">
         <div><strong>LIM</strong><small>Tu rutina</small></div>
         <svg width="64" height="24" viewBox="0 0 70 24" aria-hidden="true"><path d="M2 12 H60 M52 4 L62 12 L52 20" fill="none" stroke="#8A6A2F" stroke-width="1.8"/></svg>
-        <div style="text-align:right"><strong>AMR</strong><small>Amador Rooftop</small></div>
+        <div style="text-align:right"><strong>MDL</strong><small>Mandala Miraflores</small></div>
       </div>
       <p class="who">Pasajero/a</p>
       <p id="pname">Invitado/a VIP</p>
       <div class="grid mono">
         <div><p>Fecha</p><div>SÁB 26 DIC</div></div>
-        <div><p>Embarque</p><div>8 PM EN PUNTO</div></div>
-        <div><p>Puerta</p><div>5.º PISO</div></div>
+        <div><p>Embarque</p><div>10 PM EN PUNTO</div></div>
+        <div><p>Puerta</p><div>CANTUARIAS 151</div></div>
         <div><p>Asiento</p><div>VIP</div></div>
         <div><p>Equipaje</p><div>BUENA VIBRA</div></div>
         <div><p>Dress code</p><div>TU ACTITUD</div></div>
@@ -162,20 +162,20 @@ footer{color:var(--dim);font-size:13px;text-align:center;padding-bottom:40px}
     <a class="btn ghost" href="https://mywishlist.online/w/re5k89/evonnys-wishlist">Ver wish list</a>
   </div>
   <div class="acts">
-    <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Amador%20Rooftop%20Av.%20Camino%20Real%20315%20San%20Isidro%20Lima">Cómo llegar</a>
-    <a class="btn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Vuelo%20EV33%20%C2%B7%20Cumplea%C3%B1os%20de%20Evonny&amp;dates=20261227T010000Z/20261227T060000Z&amp;location=Amador%20Rooftop%2C%20Av.%20Camino%20Real%20315%2C%205.%C2%BA%20piso%2C%20San%20Isidro%2C%20Lima&amp;details=8%20PM%20EN%20PUNTO.%20Dress%20code%3A%20tu%20actitud%20(smart%20casual).">Agregar al calendario</a>
+    <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Mandala%20Miraflores%20Calle%20Cantuarias%20151%20Miraflores%20Lima">Cómo llegar</a>
+    <a class="btn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Vuelo%20EV33%20%C2%B7%20Cumplea%C3%B1os%20de%20Evonny&amp;dates=20261227T030000Z/20261227T080000Z&amp;location=Mandala%20Miraflores%2C%20Calle%20Cantuarias%20151%2C%20Miraflores%2C%20Lima&amp;details=10%20PM%20EN%20PUNTO.%20Dress%20code%3A%20tu%20actitud%20(smart%20casual).">Agregar al calendario</a>
   </div>
 </section>
 <footer class="wrap pass" id="foot">Nos vemos a bordo ✈</footer>
 
 <script>
 {
-const flights=[['EV31','LOS 31','ATERRIZÓ',0],['EV32','AÑO PASADO','COMPLETADO',0],['EV33','AMADOR ROOFTOP','ABORDANDO',1],['EV34','NEXT LEVEL','PROGRAMADO',0]];
+const flights=[['EV31','LOS 31','ATERRIZÓ',0],['EV32','AÑO PASADO','COMPLETADO',0],['EV33','AMADOR','DESVIADO',0],['EV33','MANDALA','ABORDANDO',1],['EV34','NEXT LEVEL','PROGRAMADO',0]];
 const board=document.getElementById('board');
 const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 board.innerHTML=flights.map(f=>`<div class="row${f[3]?' now':''}"><span class="c1 flap" data-t="${f[0]}"></span><span class="c2 flap" data-t="${f[1]}"></span><span class="c3 st flap${f[3]?' blink':''}" data-t="${f[2]}"></span></div>`).join('');
 const tiles=document.getElementById('tiles');
-tiles.innerHTML='AMADOR'.split('').map(c=>`<div class="flap" data-t="${c}"></div>`).join('');
+tiles.innerHTML='MANDALA'.split('').map(c=>`<div class="flap" data-t="${c}"></div>`).join('');
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const abc='ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
 document.querySelectorAll('.flap').forEach((el,i)=>{
@@ -192,7 +192,7 @@ document.querySelectorAll('.flap').forEach((el,i)=>{
 const pat=[3,1,2,1,4,1,1,3,2,1,1,2,4,1,2,1,3,1,1,2,1,4,2,1,3,1,2,1,1,3,2,1,4,1,1,2,3,1,2,1,1,3,1,2,4,1,2,1,3,1,1,2,2,1,3,1];
 document.getElementById('bars').innerHTML=pat.map(w=>`<i style="width:${w}px"></i>`).join('');
 
-const T=Date.UTC(2026,11,27,1,0,0);
+const T=Date.UTC(2026,11,27,3,0,0);
 const tick=()=>{
   let s=Math.max(0,Math.floor((T-Date.now())/1000));
   const d=Math.floor(s/86400);s%=86400;
